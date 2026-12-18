@@ -1,3 +1,5 @@
+# Daniel Tavera
+
 Third-year Computer Science student at Rutgers University, focused on data science, data engineering and analytics. I like taking messy, unstructured data and turning it into something people can use to make decisions.
 
 Seeking **Summer 2027** data science, data analyst and data engineering internships.
