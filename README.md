@@ -17,6 +17,7 @@ Seeking **Summer 2027** data science, data analyst and data engineering internsh
 
 ## Skills
 **Languages:** Python · SQL · Java · C · JavaScript
+
 **Tools:** VADER · Tableau · Salesforce · Git · Google Colab
 
 ## Contact
